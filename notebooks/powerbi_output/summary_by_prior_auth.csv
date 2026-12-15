@@ -1,0 +1,4 @@
+prior_auth_required,prior_auth_obtained,claims,denied_claims,denial_rate,denied_usd,recovery_usd
+True,True,46680,9880,0.21165381319622964,35871561.17,15975069.18
+True,False,7492,5310,0.708756006406834,19660128.68,8382016.38
+False,False,3340,3340,1.0,3358776.51,1357223.16
